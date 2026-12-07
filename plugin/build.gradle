@@ -12,14 +12,18 @@ repositories {
 }
 
 dependencies {
-    implementation 'org.ow2.asm:asm-tree:9.7'
+    implementation "org.ow2.asm:asm-tree:${project.asm_version}"
 }
 
 gradlePlugin {
     plugins {
-        cinercia {
-            id = 'net.edu.cinercia.plugin'
-            implementationClass = 'net.edu.cinercia.plugin.CinerciaPlugin'
+        create('cinercia') {
+            id = project.plugin_id
+            implementationClass = project.plugin_class
         }
     }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.release = project.java_release.toInteger()
 }

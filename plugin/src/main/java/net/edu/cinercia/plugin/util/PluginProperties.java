@@ -26,6 +26,6 @@ public final class PluginProperties {
     public static final String FORGE_ONLY_IN = "Lnet/minecraftforge/api/distmarker/OnlyIn;";
     public static final String FORGE_DIST = "Lnet/minecraftforge/api/distmarker/Dist;";
 
-    // Porject names that are treated as a platform
+    // Project names that are treated as a platform
     public static final Set<String> PLATFORMS = Set.of(FABRIC, NEOFORGE, FORGE);
 }

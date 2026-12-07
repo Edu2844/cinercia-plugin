@@ -1,10 +1,12 @@
 /*
- * Portions of this file are adapted from architectury-transformer
- * (dev.architectury.transformer.transformers.TransformExpectPlatform),
- * licensed under the MIT License.
+ * Derived from Architectury Transformer:
+ * dev.architectury.transformer.transformers.TransformExpectPlatform
  *
- * Copyright (c) 2020, 2021, 2022 architectury.
- * See THIRD_PARTY_NOTICES.md for the full license text and source link.
+ * Copyright (c) 2020, 2021, 2022 architectury
+ * https://github.com/architectury/architectury-transformer
+ *
+ * Licensed under the MIT License.
+ *
  */
 package net.edu.cinercia.plugin.transformer;
 
